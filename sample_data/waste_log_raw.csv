@@ -1,0 +1,269 @@
+location_id,location_name,date,fiscal_year_week,product,flavor,quantity,frosting,packaging,cost,total_cost,reason_code,notes,needs_review,source_file,page_num,run_ts
+101,Store A,10/22/2025,FY2025-FW39,mini cake,CHO,6.0,NO,NO,,,D,over-mixed,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,,,8in cake,CHO,,YES,NO,,,E,dropped,True,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,11/05/2025,FY2025-FW41,10in,Lem,4.0,,NO,,,D,wrong flavor made,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,10/26/2025,FY2025-FW39,6in,Lem,1.0,NO,,6.55,6.55,B,undersized,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,10/27/2025,FY2025-FW39,mini cake,RVL,4.0,YES,NO,8.41,33.64,B,stuck to pan,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,11/11/2025,FY2025-FW42,Cupcake,RVL,1.0,YES,NO,,,,smudged frosting,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,,,cupcake,VAN,,,NO,,,E,dropped,True,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,10/20/2025,FY2025-FW38,Cupcake,CAR,2.0,NO,NO,,,F,undersized,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,11/06/2025,FY2025-FW41,8in cake,VAN,4.0,,NO,,,D,,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,11/06/2025,FY2025-FW41,mni,CAR,1.0,NO,,9.2,9.2,B,cracked on top,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,10/21/2025,FY2025-FW39,cookie,CAR,,NO,YES,6.44,,,underbaked,False,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,,,8in,CHO,,YES,NO,5.23,,,cracked on top,True,waste-log-sa-01.pdf,page_1,2026-01-15 09:00:00
+101,Store A,11/13/2025,FY2025-FW42,cupcake,STR,,NO,,2.49,,E,dropped,False,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,10/20/2025,FY2025-FW38,mini,LEM,1.0,NO,NO,,,B,dropped,False,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,,,mini,VAN,4.0,NO,YES,3.47,13.88,F,broke when removing from pan,True,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,11/15/2025,FY2025-FW42,mini cake,cho,4.0,YES,,6.22,24.88,,cracked on top,False,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,11/01/2025,FY2025-FW40,Cupcake,VAN,4.0,YES,NO,,,D,,False,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,10/27/2025,FY2025-FW39,10in,VAN,1.0,NO,NO,,,F,broke when removing from pan,False,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,10/26/2025,FY2025-FW39,8in,-,1.0,YES,,5.29,5.29,F,slipped off tray,False,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,,,cookie,-,6.0,NO,NO,,,D,end of batter,True,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,11/16/2025,FY2025-FW42,cupcake,RVL,1.0,,YES,1.1,1.1,B,,False,waste-log-sa-01.pdf,page_2,2026-01-15 09:00:00
+101,Store A,03/28/2025,FY2025-FW09,brownie,VAN,1.0,NO,NO,,,B,stuck to pan,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/14/2025,FY2025-FW07,mini,RVL,1.0,YES,,,,F,stuck to pan,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/19/2025,FY2025-FW08,8in cake,VAN,4.0,,NO,,,B,cracked on top,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/21/2025,FY2025-FW08,6in,-,1.0,NO,YES,,,D,broke when removing from pan,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,,,8in,VAN,,YES,,6.47,,,stuck to pan,True,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/04/2025,FY2025-FW10,mni,LEM,1.0,,NO,,,,,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/05/2025,FY2025-FW10,8in cake,cho,1.0,NO,YES,8.13,8.13,B,donated,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/07/2025,FY2025-FW10,Cupcake,CHO,,,YES,8.89,,B,cracked on top,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/20/2025,FY2025-FW08,cookie,Lem,1.0,,NO,,,B,undersized,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/20/2025,FY2025-FW08,6in,STR,2.0,YES,YES,4.88,9.76,B,stuck to pan,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/04/2025,FY2025-FW10,Cupcake,-,2.0,,YES,5.03,10.06,B,undersized,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,,,mini,STR,1.0,,YES,,,D,smudged frosting,True,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/04/2025,FY2025-FW10,Cupcake,-,4.0,,,,,E,,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/28/2025,FY2025-FW09,mini cake,RVL,1.0,NO,YES,,,D,stuck to pan,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/08/2025,FY2025-FW11,6in,CHO,1.0,NO,YES,,,B,underbaked,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/06/2025,FY2025-FW10,brownie,-,2.0,,NO,,,D,smudged frosting,False,waste-log-sa-02.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/16/2025,FY2025-FW07,mini,VAN,,NO,,,,D,donated,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/18/2025,FY2025-FW08,6in,-,4.0,NO,,,,B,expired,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/04/2025,FY2025-FW06,8in,CHO,1.0,NO,,,,B,dropped,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,,,6in,cho,1.0,YES,,4.29,4.29,D,broke when removing from pan,True,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/04/2025,FY2025-FW06,6in,RVL,,,YES,,,D,broke when removing from pan,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/07/2025,FY2025-FW06,mini cake,Lem,3.0,NO,YES,,,,broke when removing from pan,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/20/2025,FY2025-FW08,cupcake,LEM,3.0,NO,,,,B,broke when removing from pan,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/03/2025,FY2025-FW05,8in,RVL,,NO,,,,E,dropped,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/18/2025,FY2025-FW08,cupcake,CAR,2.0,NO,NO,5.49,10.98,B,broke when removing from pan,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/11/2025,FY2025-FW07,10in,RVL,6.0,,NO,8.11,48.66,B,broke when removing from pan,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/26/2025,FY2025-FW09,mini cake,cho,2.0,YES,NO,8.44,16.88,B,cracked on top,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,03/09/2025,FY2025-FW06,brownie,-,3.0,YES,,3.53,10.59,D,smudged frosting,False,waste-log-sa-03.pdf,page_1,2026-01-15 09:00:00
+101,Store A,,,8in cake,RVL,3.0,NO,NO,4.96,14.88,B,box crushed,True,waste-log-sa-03.pdf,page_2,2026-01-15 09:00:00
+101,Store A,03/10/2025,FY2025-FW06,brownie,STR,1.0,,YES,4.15,4.15,B,dropped,False,waste-log-sa-03.pdf,page_2,2026-01-15 09:00:00
+101,Store A,03/18/2025,FY2025-FW08,mini,cho,2.0,NO,NO,,,D,slipped off tray,False,waste-log-sa-03.pdf,page_2,2026-01-15 09:00:00
+101,Store A,03/10/2025,FY2025-FW06,mini cake,Lem,1.0,NO,,,,B,broke when removing from pan,False,waste-log-sa-03.pdf,page_2,2026-01-15 09:00:00
+101,Store A,03/03/2025,FY2025-FW05,cookie,cho,2.0,NO,NO,5.73,11.46,B,cracked on top,False,waste-log-sa-03.pdf,page_2,2026-01-15 09:00:00
+101,Store A,03/16/2025,FY2025-FW07,Cupcake,-,2.0,,NO,0.83,1.66,X,slipped off tray,False,waste-log-sa-03.pdf,page_2,2026-01-15 09:00:00
+101,Store A,03/10/2025,FY2025-FW06,brownie,VAN,,YES,,3.58,,,stuck to pan,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/31/2025,FY2025-FW09,mini cake,Lem,3.0,NO,YES,,,B,stuck to pan,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/12/2025,FY2025-FW07,Mini,CAR,1.0,YES,,,,D,undersized,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/10/2025,FY2025-FW06,Mini,cho,1.0,NO,,6.39,6.39,,expired,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/05/2025,FY2025-FW10,mni,RVL,6.0,,,2.47,14.82,D,underbaked,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/16/2025,FY2025-FW07,Mini,cho,1.0,NO,NO,,,,smudged frosting,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,,,Cupcake,LEM,1.0,NO,NO,6.08,6.08,E,broke when removing from pan,True,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/02/2025,FY2025-FW10,8in cake,cho,3.0,NO,YES,7.35,22.05,D,dropped,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/23/2025,FY2025-FW08,Cupcake,RVL,,NO,,,,,expired,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/14/2025,FY2025-FW07,10in,cho,6.0,NO,,,,B,,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/04/2025,FY2025-FW10,8in,VAN,1.0,NO,,,,F,undersized,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,,,Cupcake,CAR,4.0,,YES,,,B,dropped,True,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/17/2025,FY2025-FW07,cookie,VAN,1.0,,,7.01,7.01,B,,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/18/2025,FY2025-FW08,cupcake,CAR,2.0,NO,,,,,dropped,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/02/2025,FY2025-FW10,6in,cho,1.0,NO,,,,E,undersized,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,03/10/2025,FY2025-FW06,mini,CHO,3.0,,NO,6.75,20.25,F,stuck to pan,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+101,Store A,04/01/2025,FY2025-FW10,6in,cho,1.0,NO,YES,3.76,3.76,X,,False,waste-log-sa-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,07/12/2025,FY2025-FW24,mini,cho,1.0,YES,NO,5.8,5.8,F,,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/20/2025,FY2025-FW25,Cupcake,Lem,2.0,,NO,7.89,15.78,X,dropped,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/15/2025,FY2025-FW25,brownie,-,2.0,YES,NO,,,B,stuck to pan,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/18/2025,FY2025-FW25,brownie,LEM,4.0,NO,NO,,,D,cracked on top,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,,,Mini,Lem,3.0,YES,,3.88,11.64,B,stuck to pan,True,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,,,10in,-,1.0,NO,,,,B,underbaked,True,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/12/2025,FY2025-FW24,6in,CHO,2.0,NO,NO,,,D,broke when removing from pan,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/04/2025,FY2025-FW23,6in,-,4.0,NO,NO,,,F,underbaked,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/17/2025,FY2025-FW25,Cupcake,CHO,,NO,NO,,,E,end of batter,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/23/2025,FY2025-FW26,mni,VAN,,NO,NO,,,B,,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/19/2025,FY2025-FW25,mni,CAR,1.0,NO,YES,6.25,6.25,B,wrong flavor made,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/22/2025,FY2025-FW26,8in,RVL,2.0,YES,,3.19,6.38,,broke when removing from pan,False,waste-log-sb-01.pdf,page_1,2026-01-15 09:00:00
+202,Store B,06/30/2025,FY2025-FW22,cupcake,cho,2.0,,,6.52,13.04,E,end of batter,False,waste-log-sb-01.pdf,page_2,2026-01-15 09:00:00
+202,Store B,07/06/2025,FY2025-FW23,8in cake,LEM,1.0,,YES,6.12,6.12,,expired,False,waste-log-sb-01.pdf,page_2,2026-01-15 09:00:00
+202,Store B,07/26/2025,FY2025-FW26,Cupcake,CAR,,,NO,,,X,expired,False,waste-log-sb-01.pdf,page_2,2026-01-15 09:00:00
+202,Store B,07/10/2025,FY2025-FW24,brownie,cho,2.0,NO,,,,X,undersized,False,waste-log-sb-01.pdf,page_2,2026-01-15 09:00:00
+202,Store B,,,cookie,CHO,2.0,NO,NO,,,D,broke when removing from pan,True,waste-log-sb-01.pdf,page_2,2026-01-15 09:00:00
+202,Store B,07/05/2025,FY2025-FW23,cookie,STR,3.0,NO,YES,,,B,,False,waste-log-sb-01.pdf,page_2,2026-01-15 09:00:00
+202,Store B,08/06/2025,FY2025-FW28,mni,CHO,6.0,YES,,5.7,34.2,D,,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/16/2025,FY2025-FW29,8in,VAN,4.0,,NO,7.83,31.32,X,stuck to pan,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,,,mni,RVL,2.0,YES,,,,B,,True,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/13/2025,FY2025-FW29,Mini,-,6.0,,NO,7.17,43.02,D,stuck to pan,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/03/2025,FY2025-FW27,6in,RVL,4.0,NO,NO,0.96,3.84,D,broke when removing from pan,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/14/2025,FY2025-FW29,8in,VAN,4.0,,NO,,,B,donated,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,,,mini cake,CHO,2.0,YES,,,,B,smudged frosting,True,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/23/2025,FY2025-FW30,8in cake,CAR,4.0,YES,NO,,,E,broke when removing from pan,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/21/2025,FY2025-FW30,mni,Lem,1.0,NO,NO,,,F,undersized,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/14/2025,FY2025-FW29,8in cake,CHO,1.0,,,,,X,wrong flavor made,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/16/2025,FY2025-FW29,Cupcake,-,2.0,NO,NO,3.37,6.74,X,undersized,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/15/2025,FY2025-FW29,Mini,CHO,1.0,,NO,,,B,expired,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,08/07/2025,FY2025-FW28,Cupcake,STR,2.0,NO,NO,4.93,9.86,B,,False,waste-log-sb-02.jpg,page_1,2026-01-15 09:00:00
+202,Store B,07/28/2025,FY2025-FW26,cupcake,CAR,4.0,NO,YES,7.49,29.96,B,stuck to pan,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/10/2025,FY2025-FW24,cupcake,LEM,4.0,YES,NO,,,F,box crushed,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,,,brownie,-,3.0,NO,NO,,,E,,True,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/29/2025,FY2025-FW27,cookie,cho,6.0,NO,,,,,smudged frosting,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/12/2025,FY2025-FW24,Mini,-,2.0,NO,NO,4.54,9.08,B,,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/28/2025,FY2025-FW26,8in,CAR,,NO,YES,,,F,undersized,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/23/2025,FY2025-FW26,6in,CAR,1.0,YES,NO,,,E,donated,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/04/2025,FY2025-FW23,6in,CAR,2.0,NO,NO,5.29,10.58,E,stuck to pan,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/15/2025,FY2025-FW25,mini,CAR,6.0,NO,,,,B,,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/19/2025,FY2025-FW25,8in cake,VAN,1.0,NO,,,,B,expired,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,,,10in,LEM,4.0,NO,NO,5.3,21.2,X,,True,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/20/2025,FY2025-FW25,8in,VAN,2.0,,,,,B,end of batter,False,waste-log-sb-03.pdf,page_1,2026-01-15 09:00:00
+202,Store B,07/21/2025,FY2025-FW25,brownie,CAR,1.0,NO,NO,,,X,wrong flavor made,False,waste-log-sb-03.pdf,page_2,2026-01-15 09:00:00
+202,Store B,07/16/2025,FY2025-FW25,brownie,CAR,2.0,NO,NO,,,D,stuck to pan,False,waste-log-sb-03.pdf,page_2,2026-01-15 09:00:00
+202,Store B,07/16/2025,FY2025-FW25,6in,CHO,2.0,YES,NO,0.61,1.22,X,undersized,False,waste-log-sb-03.pdf,page_2,2026-01-15 09:00:00
+202,Store B,,,Cupcake,cho,4.0,NO,,,,F,dropped,True,waste-log-sb-03.pdf,page_2,2026-01-15 09:00:00
+202,Store B,,,Mini,LEM,1.0,NO,,,,,stuck to pan,True,waste-log-sb-03.pdf,page_2,2026-01-15 09:00:00
+202,Store B,07/09/2025,FY2025-FW24,mni,LEM,2.0,,,7.62,15.24,B,undersized,False,waste-log-sb-03.pdf,page_2,2026-01-15 09:00:00
+202,Store B,12/03/2025,FY2025-FW45,Cupcake,VAN,2.0,,NO,6.94,13.88,B,stuck to pan,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/14/2025,FY2025-FW42,10in,CHO,2.0,NO,YES,7.48,14.96,,over-mixed,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/24/2025,FY2025-FW43,cupcake,CHO,2.0,NO,,,,B,underbaked,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/24/2025,FY2025-FW43,mni,CHO,1.0,NO,YES,,,F,undersized,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,,,Cupcake,RVL,1.0,YES,NO,,,D,stuck to pan,True,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/27/2025,FY2025-FW44,8in cake,-,3.0,NO,,8.48,25.44,B,,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,12/05/2025,FY2025-FW45,mini,CAR,4.0,NO,NO,,,X,smudged frosting,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/20/2025,FY2025-FW43,brownie,CAR,4.0,YES,NO,,,D,wrong flavor made,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,,,8in cake,-,1.0,NO,YES,,,D,stuck to pan,True,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/14/2025,FY2025-FW42,6in,cho,1.0,NO,NO,,,F,slipped off tray,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/27/2025,FY2025-FW44,mni,-,4.0,,NO,,,D,cracked on top,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,12/03/2025,FY2025-FW45,cookie,LEM,1.0,YES,NO,,,D,stuck to pan,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,12/08/2025,FY2025-FW45,Mini,cho,,NO,,,,X,cracked on top,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/18/2025,FY2025-FW43,8in,LEM,1.0,NO,NO,,,B,cracked on top,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,12/01/2025,FY2025-FW44,6in,VAN,,NO,NO,7.71,,B,end of batter,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/23/2025,FY2025-FW43,Mini,cho,2.0,NO,NO,,,B,broke when removing from pan,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,12/06/2025,FY2025-FW45,brownie,LEM,,YES,NO,,,D,broke when removing from pan,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/12/2025,FY2025-FW42,Cupcake,VAN,,NO,,,,E,cracked on top,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,12/06/2025,FY2025-FW45,mini cake,CHO,6.0,,YES,5.56,33.36,E,expired,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+202,Store B,11/21/2025,FY2025-FW43,cupcake,Lem,2.0,NO,,,,B,expired,False,waste-log-sb-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,07/19/2025,FY2025-FW25,mini,-,2.0,YES,YES,5.52,11.04,,cracked on top,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/05/2025,FY2025-FW23,Cupcake,-,1.0,,NO,,,,,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/09/2025,FY2025-FW24,Cupcake,VAN,4.0,YES,YES,0.67,2.68,D,stuck to pan,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/01/2025,FY2025-FW23,mini cake,CHO,6.0,NO,,,,B,dropped,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/04/2025,FY2025-FW23,brownie,LEM,,YES,NO,,,B,stuck to pan,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/13/2025,FY2025-FW24,brownie,CHO,,,NO,,,X,end of batter,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/08/2025,FY2025-FW24,8in,CAR,1.0,NO,YES,,,B,underbaked,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/10/2025,FY2025-FW24,Cupcake,VAN,,YES,YES,,,D,stuck to pan,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,,,6in,VAN,4.0,NO,,,,D,,True,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/16/2025,FY2025-FW25,6in,STR,1.0,NO,,,,X,expired,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/20/2025,FY2025-FW25,cupcake,CHO,6.0,YES,YES,,,D,underbaked,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/01/2025,FY2025-FW23,mini,cho,1.0,NO,,,,B,undersized,False,waste-log-sc-01.pdf,page_1,2026-01-15 09:00:00
+303,Store C,07/26/2025,FY2025-FW26,Mini,STR,,YES,,,,,stuck to pan,False,waste-log-sc-01.pdf,page_2,2026-01-15 09:00:00
+303,Store C,,,Cupcake,VAN,2.0,,,6.19,12.38,B,stuck to pan,True,waste-log-sc-01.pdf,page_2,2026-01-15 09:00:00
+303,Store C,07/05/2025,FY2025-FW23,cookie,STR,2.0,,YES,9.42,18.84,,stuck to pan,False,waste-log-sc-01.pdf,page_2,2026-01-15 09:00:00
+303,Store C,07/17/2025,FY2025-FW25,mini cake,VAN,,NO,NO,8.76,,X,slipped off tray,False,waste-log-sc-01.pdf,page_2,2026-01-15 09:00:00
+303,Store C,,,6in,Lem,1.0,,,,,B,dropped,True,waste-log-sc-01.pdf,page_2,2026-01-15 09:00:00
+303,Store C,07/08/2025,FY2025-FW24,8in,cho,6.0,NO,,2.47,14.82,E,undersized,False,waste-log-sc-01.pdf,page_2,2026-01-15 09:00:00
+303,Store C,02/28/2025,FY2025-FW05,cupcake,RVL,1.0,NO,,7.3,7.3,X,broke when removing from pan,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/04/2025,FY2025-FW06,mini cake,-,1.0,NO,NO,,,,,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/25/2025,FY2025-FW09,brownie,Lem,,NO,YES,,,B,box crushed,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,,,8in,CAR,1.0,YES,,,,F,slipped off tray,True,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/03/2025,FY2025-FW05,10in,VAN,,,NO,,,B,stuck to pan,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/03/2025,FY2025-FW05,mni,cho,2.0,,NO,7.54,15.08,D,slipped off tray,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,02/27/2025,FY2025-FW05,mni,RVL,4.0,NO,NO,,,X,dropped,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/19/2025,FY2025-FW08,10in,RVL,,NO,NO,1.26,,F,dropped,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/13/2025,FY2025-FW07,8in,-,,YES,NO,3.77,,B,dropped,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/18/2025,FY2025-FW08,6in,-,4.0,YES,,0.84,3.36,F,stuck to pan,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,02/28/2025,FY2025-FW05,cupcake,RVL,1.0,,NO,,,D,cracked on top,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,,,mini,STR,,NO,,1.06,,B,slipped off tray,True,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/06/2025,FY2025-FW06,6in,CAR,,YES,,5.1,,,cracked on top,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/22/2025,FY2025-FW08,8in,VAN,4.0,NO,NO,,,B,underbaked,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/16/2025,FY2025-FW07,8in,cho,,YES,NO,,,B,undersized,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/09/2025,FY2025-FW06,cookie,VAN,3.0,YES,YES,,,B,cracked on top,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/13/2025,FY2025-FW07,brownie,Lem,3.0,YES,YES,,,D,,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/16/2025,FY2025-FW07,8in,Lem,3.0,,NO,,,D,broke when removing from pan,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/18/2025,FY2025-FW08,cupcake,CAR,2.0,NO,,4.19,8.38,D,expired,False,waste-log-sc-02.jpg,page_1,2026-01-15 09:00:00
+303,Store C,03/01/2025,FY2025-FW05,cupcake,-,2.0,YES,NO,,,F,,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/22/2025,FY2025-FW08,mni,LEM,2.0,,,6.89,13.78,F,stuck to pan,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/03/2025,FY2025-FW05,Mini,CAR,1.0,NO,YES,,,D,smudged frosting,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,,,mini,RVL,1.0,NO,YES,2.96,2.96,X,donated,True,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,02/27/2025,FY2025-FW05,10in,-,1.0,NO,NO,,,D,slipped off tray,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/16/2025,FY2025-FW07,mini cake,VAN,4.0,NO,NO,,,D,wrong flavor made,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/12/2025,FY2025-FW07,mni,RVL,,YES,NO,3.58,,F,cracked on top,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,02/25/2025,FY2025-FW05,cookie,LEM,1.0,NO,NO,,,E,broke when removing from pan,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/14/2025,FY2025-FW07,Mini,CAR,3.0,NO,NO,,,D,dropped,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/23/2025,FY2025-FW08,10in,STR,6.0,NO,YES,,,B,broke when removing from pan,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/01/2025,FY2025-FW05,mini,cho,,NO,NO,2.02,,B,cooler left open,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/16/2025,FY2025-FW07,8in,CHO,2.0,,NO,,,E,,False,waste-log-sc-03.pdf,page_1,2026-01-15 09:00:00
+303,Store C,03/18/2025,FY2025-FW08,mini,Lem,4.0,YES,,,,F,stuck to pan,False,waste-log-sc-03.pdf,page_2,2026-01-15 09:00:00
+303,Store C,03/21/2025,FY2025-FW08,6in,CAR,2.0,YES,,,,,expired,False,waste-log-sc-03.pdf,page_2,2026-01-15 09:00:00
+303,Store C,03/17/2025,FY2025-FW07,Mini,cho,6.0,,NO,,,B,expired,False,waste-log-sc-03.pdf,page_2,2026-01-15 09:00:00
+303,Store C,03/08/2025,FY2025-FW06,6in,CHO,2.0,YES,NO,5.24,10.48,F,dropped,False,waste-log-sc-03.pdf,page_2,2026-01-15 09:00:00
+303,Store C,09/04/2025,FY2025-FW32,mini,STR,1.0,YES,NO,4.31,4.31,F,slipped off tray,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,09/08/2025,FY2025-FW32,Cupcake,cho,1.0,YES,YES,4.35,4.35,X,broke when removing from pan,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,09/07/2025,FY2025-FW32,Cupcake,Lem,,NO,,,,B,,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,08/26/2025,FY2025-FW31,Mini,CAR,1.0,,YES,,,B,undersized,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,,,mini cake,RVL,1.0,NO,NO,8.65,8.65,,dropped,True,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,09/06/2025,FY2025-FW32,Cupcake,-,2.0,NO,,,,B,,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,09/02/2025,FY2025-FW32,8in cake,Lem,1.0,NO,YES,,,E,broke when removing from pan,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,09/10/2025,FY2025-FW33,mni,RVL,,NO,,,,D,broke when removing from pan,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,09/02/2025,FY2025-FW32,10in,Lem,1.0,,NO,2.03,2.03,D,expired,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,08/17/2025,FY2025-FW29,mini cake,STR,4.0,,YES,,,B,slipped off tray,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,08/19/2025,FY2025-FW30,mini,CHO,3.0,NO,,7.48,22.44,X,slipped off tray,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,09/02/2025,FY2025-FW32,Mini,CAR,2.0,,NO,2.75,5.5,D,dropped,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,08/26/2025,FY2025-FW31,Mini,RVL,4.0,,NO,,,B,,False,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,,,Cupcake,LEM,2.0,NO,YES,8.15,16.3,B,,True,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+303,Store C,,,cupcake,RVL,2.0,NO,YES,,,B,smudged frosting,True,waste-log-sc-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,05/20/2025,FY2025-FW17,cupcake,-,1.0,YES,NO,,,F,broke when removing from pan,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,06/06/2025,FY2025-FW19,8in,VAN,3.0,,,,,F,undersized,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,,,8in,LEM,4.0,NO,YES,,,D,stuck to pan,True,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,05/30/2025,FY2025-FW18,8in,VAN,1.0,,NO,,,,cracked on top,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,06/03/2025,FY2025-FW19,brownie,STR,2.0,NO,YES,5.23,10.46,B,,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,06/13/2025,FY2025-FW20,8in cake,CAR,1.0,NO,NO,1.46,1.46,B,wrong flavor made,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,05/31/2025,FY2025-FW18,6in,LEM,1.0,NO,,3.51,3.51,B,broke when removing from pan,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,05/31/2025,FY2025-FW18,Cupcake,RVL,1.0,NO,YES,,,B,dropped,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,,,brownie,STR,,NO,NO,6.57,,E,,True,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,05/28/2025,FY2025-FW18,brownie,CAR,3.0,NO,YES,8.39,25.17,B,wrong flavor made,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,05/25/2025,FY2025-FW17,mni,Lem,6.0,YES,NO,,,B,,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,05/30/2025,FY2025-FW18,cupcake,cho,6.0,NO,NO,6.76,40.56,D,broke when removing from pan,False,waste-log-sd-01.pdf,page_1,2026-01-15 09:00:00
+404,Store D,,,6in,VAN,,NO,NO,8.94,,B,,True,waste-log-sd-01.pdf,page_2,2026-01-15 09:00:00
+404,Store D,05/19/2025,FY2025-FW16,cupcake,cho,,YES,NO,5.03,,,dropped,False,waste-log-sd-01.pdf,page_2,2026-01-15 09:00:00
+404,Store D,,,8in,cho,4.0,NO,NO,,,B,end of batter,True,waste-log-sd-01.pdf,page_2,2026-01-15 09:00:00
+404,Store D,05/28/2025,FY2025-FW18,10in,LEM,2.0,,NO,6.24,12.48,D,cracked on top,False,waste-log-sd-01.pdf,page_2,2026-01-15 09:00:00
+404,Store D,05/26/2025,FY2025-FW17,Cupcake,Lem,2.0,,NO,,,F,dropped,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,05/26/2025,FY2025-FW17,Mini,CAR,6.0,,NO,,,B,broke when removing from pan,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,05/25/2025,FY2025-FW17,6in,Lem,,,YES,,,E,dropped,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,06/02/2025,FY2025-FW18,cookie,cho,4.0,YES,YES,7.88,31.52,F,dropped,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,05/26/2025,FY2025-FW17,mini cake,-,3.0,NO,,6.16,18.48,B,slipped off tray,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,06/07/2025,FY2025-FW19,8in cake,VAN,1.0,YES,NO,2.23,2.23,,broke when removing from pan,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,05/31/2025,FY2025-FW18,mini cake,-,1.0,NO,NO,,,F,end of batter,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,05/20/2025,FY2025-FW17,cupcake,VAN,,NO,NO,9.27,,B,smudged frosting,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,06/15/2025,FY2025-FW20,10in,CAR,4.0,NO,YES,,,B,expired,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,06/05/2025,FY2025-FW19,8in,STR,1.0,,YES,8.8,8.8,F,undersized,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,06/11/2025,FY2025-FW20,brownie,CAR,1.0,,,8.64,8.64,X,broke when removing from pan,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,06/05/2025,FY2025-FW19,Mini,cho,2.0,NO,YES,8.59,17.18,D,stuck to pan,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,06/06/2025,FY2025-FW19,mni,RVL,2.0,NO,NO,,,F,broke when removing from pan,False,waste-log-sd-02.jpg,page_1,2026-01-15 09:00:00
+404,Store D,08/07/2025,FY2025-FW28,Cupcake,RVL,3.0,NO,NO,,,X,dropped,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/17/2025,FY2025-FW29,10in,LEM,2.0,,NO,,,,end of batter,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/14/2025,FY2025-FW29,8in cake,LEM,6.0,,NO,,,B,broke when removing from pan,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,,,mini cake,STR,1.0,,YES,1.77,1.77,D,smudged frosting,True,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/08/2025,FY2025-FW28,mini cake,VAN,6.0,NO,YES,,,B,stuck to pan,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/05/2025,FY2025-FW28,mini cake,CAR,1.0,NO,,,,D,expired,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,07/23/2025,FY2025-FW26,Mini,VAN,,NO,NO,,,D,expired,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/11/2025,FY2025-FW28,mini cake,-,3.0,NO,NO,,,F,broke when removing from pan,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/04/2025,FY2025-FW27,6in,LEM,1.0,NO,NO,,,D,,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,07/28/2025,FY2025-FW26,Cupcake,cho,,YES,NO,,,B,undersized,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/05/2025,FY2025-FW28,cookie,Lem,2.0,NO,,6.53,13.06,B,broke when removing from pan,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/05/2025,FY2025-FW28,6in,CHO,3.0,NO,,,,X,end of batter,False,waste-log-sd-03.pdf,page_1,2026-01-15 09:00:00
+404,Store D,08/13/2025,FY2025-FW29,Cupcake,STR,1.0,YES,YES,,,D,broke when removing from pan,False,waste-log-sd-03.pdf,page_2,2026-01-15 09:00:00
+404,Store D,,,mini,cho,,,NO,,,B,broke when removing from pan,True,waste-log-sd-03.pdf,page_2,2026-01-15 09:00:00
+404,Store D,08/15/2025,FY2025-FW29,cupcake,STR,,NO,YES,,,F,stuck to pan,False,waste-log-sd-03.pdf,page_2,2026-01-15 09:00:00
+404,Store D,08/07/2025,FY2025-FW28,Mini,STR,1.0,NO,NO,,,,cracked on top,False,waste-log-sd-03.pdf,page_2,2026-01-15 09:00:00
+404,Store D,10/31/2025,FY2025-FW40,mni,LEM,1.0,YES,,,,D,cooler left open,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/15/2025,FY2025-FW38,brownie,VAN,6.0,NO,NO,8.25,49.5,D,,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/21/2025,FY2025-FW39,mini cake,cho,2.0,NO,YES,0.73,1.46,B,undersized,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/15/2025,FY2025-FW38,Cupcake,CAR,1.0,NO,YES,,,D,dropped,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/17/2025,FY2025-FW38,8in,RVL,,YES,NO,0.76,,B,broke when removing from pan,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/23/2025,FY2025-FW39,cookie,Lem,1.0,,NO,,,,expired,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,11/01/2025,FY2025-FW40,6in,RVL,2.0,NO,NO,0.81,1.62,D,dropped,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,11/06/2025,FY2025-FW41,Cupcake,LEM,1.0,YES,NO,,,D,undersized,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/19/2025,FY2025-FW38,Mini,CHO,,NO,,,,B,end of batter,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/28/2025,FY2025-FW40,cookie,CAR,1.0,,YES,3.76,3.76,B,,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,11/01/2025,FY2025-FW40,mni,CHO,1.0,NO,YES,,,X,undersized,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,11/10/2025,FY2025-FW41,cookie,CAR,,YES,YES,,,X,slipped off tray,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/21/2025,FY2025-FW39,8in,RVL,1.0,NO,NO,,,E,broke when removing from pan,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00
+404,Store D,10/18/2025,FY2025-FW38,mini,LEM,1.0,NO,NO,,,,stuck to pan,False,waste-log-sd-04.jpg,page_1,2026-01-15 09:00:00

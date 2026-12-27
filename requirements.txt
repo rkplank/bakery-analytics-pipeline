@@ -1,0 +1,17 @@
+# Core data processing (NB01–NB03)
+pandas>=2.0
+numpy>=1.24
+
+# Google Sheets I/O (NB02–NB04) — reads L-10, writes shared workbook
+gspread>=6.0
+google-auth>=2.0
+
+# Waste-log digitization (NB04)
+anthropic>=0.40          # Claude Vision API for handwritten-log OCR
+pymupdf>=1.24            # PDF -> image rendering for scanned logs
+
+# Notebooks run in Google Colab, where google-colab, google.auth, and
+# drive-mount utilities are preinstalled. This file lists the packages
+# the notebooks pip-install at runtime so the pipeline is reproducible.
+
+# To run the tests and scripts locally, use requirements-dev.txt
