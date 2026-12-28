@@ -131,7 +131,7 @@ The tests, data generator, and charts run anywhere with Python.
 
 ## Who did what
 
-**My work:** I was project manager for the five-person team, wrote all four pipeline notebooks, and owned the dashboard's Executive Overview page.
+**My work:** I was project manager for the five-person team and wrote all four pipeline notebooks. I led the dashboard build, connecting the data, planning each page, and building the Executive Overview page myself. I also wrote the final report and maintenance guide and ran the client handoff.
 
 **My teammates:** The other four members each owned one of the remaining dashboard pages and helped extract data from the source systems. The final analysis was shared across the team.
 
